@@ -1,0 +1,233 @@
+*{
+    margin: 0%;
+}
+.header{
+    height: 20vh;
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+.navbar{
+    background-color: rgba(0, 0, 0, 0.4);
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;   
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+  
+}
+.nav-img img{
+    width: 220px;
+    margin-left: 100px;
+
+}
+.nav-link{
+    margin-right: 80px;
+}
+.nav-link a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    margin-inline: 15px;
+}
+.nav-link a:hover{
+    color: darkgray;
+    transition: all 0.5s;
+}
+.title-page1{
+    height: 20vh;
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #e9dbdb;
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.link-header{
+    display: flex;
+    margin-right: 150px;
+}
+.link-header a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #515151;
+    margin-inline: 5px;
+}
+.link-header p{
+    font-size: 18px;
+    color: #666666;
+}
+.title-page1 h1{
+    margin-left: 150px;
+    font-size: 24px;
+    color: #303030;
+}
+.page2{
+    height: 300vh;
+}
+.title-page2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.title-page2 i{
+    font-size: 40px;
+    color: #d8b478;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+.title-page2 h2{
+    font-size: 30px;
+    color: #303030;
+    margin-bottom: 10px;
+}
+.title-page2 p{
+    font-size: 17px;
+    color: #888888;
+}
+.page2-container{
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.box-page2{
+    width: 30%;
+    height: 250px;
+
+}
+.title-box{
+    display: flex;
+    justify-content: space-between;
+}
+.page2-container h3{
+    font-size: 18px;
+    color: #303030;
+}
+.page2-container h4{
+    font-size: 18px;
+    color: #d8b478;
+}
+.page2-container p{
+    font-size: 15px;
+    color: #686868;
+}
+/*start section footer*/
+.footer-1 {
+    height: 60vh;
+    background-color: rgb(21, 21, 20);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box-footer {
+    width: 24%;
+    height: 300px;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.box-footer h3 {
+    padding-left: 30px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.box-footer p {
+    padding-left: 30px;
+    margin-bottom: 20px;
+    color: #969696;
+    font-size: 18px;
+}
+
+.box4 {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer-list {
+    display: flex;
+
+}
+
+.footer-list i {
+    padding-left: 30px;
+    margin-inline: 20px;
+    margin-bottom: 35px;
+    width: 30px;
+    color: #969696;
+}
+
+.footer-list a {
+    text-decoration: none;
+    color: #969696;
+    font-size: 18px;
+}
+
+.footer2 {
+    height:50vh;
+    background-color: #121212;
+}
+
+.img-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 15px;
+    color: #777777;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.link-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.link-footer i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #777777;
+    background-color: #484540;
+    margin-inline: 5px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.link-footer a {
+    text-decoration: none;
+}
+
+.link-footer i:hover {
+    color: white;
+    background-color: rgb(0, 100, 255);
+}

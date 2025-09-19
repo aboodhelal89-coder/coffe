@@ -1,0 +1,435 @@
+*{
+    margin: 0%;
+}
+.header{
+    background-image: linear-gradient(rgb(0 0 0/0.6),rgb(0 0 0/0.6)),url(https://www.engage.veented.com/cafe/wp-content/uploads/sites/29/2017/04/full-1.jpg);
+    background-attachment:fixed ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.navbar{
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    z-index: 3;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 20px;
+
+}
+.nav-img img{
+    width: 220px;
+    margin-left: 100px;
+
+}
+.nav-link{
+    margin-right: 80px;
+}
+.nav-link a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    margin-inline: 15px;
+}
+.nav-link a:hover{
+    color: darkgray;
+    transition: all 0.5s;
+}
+.title{
+    position: absolute;
+    z-index: 1;
+    top: 35%;
+    left: 38%;
+    text-align: center;
+    color: #ffffff;
+    font-family: "PT Serif", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.title p{
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.title h1{
+    font-size: 75px;
+    margin-bottom: 10px;
+}
+.title-button{
+    margin-top: 45px;
+   
+}
+.title-button button{
+    margin-inline: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 2px solid #ffffff;
+}
+.b-1{
+    background: none;
+    color: #ffffff;
+}
+.b-2{
+    background-color: rgb(255, 255, 255);
+    color: #121212;
+}
+.title-button button:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #121212;
+    transform: rotate(1.1);
+    cursor: pointer;
+    transition: all 0.5s;
+}
+/*start section page 2*/
+.title-page2{
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "PT Serif", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.title-page2 h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #303030;
+}
+.title-page2 p{
+    font-size: 19px;
+    color: #606060;
+}
+.page2-container{
+    padding-top: 40px;
+    padding-bottom:30px ;
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70vh;
+}
+.page2-img{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.page2-img img{
+    width: 70%;
+    height: 100%;
+    border-radius: 15px;
+}
+.page2-para{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-family: "PT Serif", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+.list-page2{
+    display: flex;
+}
+.list-page2 i{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid #d8b478;
+    background-color: #d8b478;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f4ecec;
+}
+.list-page2 p{
+    font-size: 16px;
+    color: #686868;
+    margin-inline: 10px;
+
+}
+.page2-para h3{
+    font-size: 32px;
+    color: #303030;
+    margin-bottom: 15px;
+
+}
+.page2-para p{
+    font-size: 16px;
+    color: #686868;
+}
+/*start section page 3*/
+.page3{
+    height: 40vh;
+    background-image: linear-gradient(rgb(0 0 0/0.5),rgb(0 0 0/0.5)) ,url('https://www.engage.veented.com/cafe/wp-content/uploads/sites/29/2017/04/photo-1452857104086-714916ddacbe.jpeg?id=289');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.page3-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    font-family: "PT Serif", serif;
+    font-weight: 500;
+    font-style: normal;
+
+}
+.box-page3{
+    width: 23%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-page3 h1{
+    font-size: 52px;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box-page3 i{
+    font-size: 45px;
+    color: #ffffff;
+
+}
+.box-page3 p{
+    font-size: 20px;
+    color: #ffffffcc;
+}
+/*start section page 4*/
+.pag4{
+    height: 120vh;
+}
+.page4-title{
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "PT Serif", serif;
+    font-weight: 500;
+    font-style: normal;
+}
+.page4-title h2{
+    font-size: 30px;
+    color: #303030;
+    margin-bottom: 15px;
+}
+.page4-title p{
+    font-size: 17px;
+    color: #888888;
+}
+.page4-container{
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.box-page4{
+    width: 30%;
+    height: 250px;
+
+}
+.title-box{
+    display: flex;
+    justify-content: space-between;
+}
+.page4-container h3{
+    font-size: 18px;
+    color: #303030;
+}
+.page4-container h4{
+    font-size: 18px;
+    color: #d8b478;
+}
+.page4-container p{
+    font-size: 15px;
+    color: #686868;
+}
+/*start section page 5*/
+.container-page5{
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "PT Serif", serif;
+    font-weight: 500;
+    font-style: normal;
+    height: 80vh;
+}
+.para-page5{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.page5-map{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.page5-map iframe{
+    width: 80%;
+    height: 100%;
+    border-radius: 15px;
+}
+.list-page5{
+    display: flex;
+}
+.list-page5 i{
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+    border-radius: 50%;
+    border: 1px solid #d8b478;
+    color: #f4ecec;
+    background-color: #d8b478;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.list-page5 p{
+    font-size: 15px;
+    color: #686868;
+    margin-inline: 10px;
+}
+.para-page5 h5{
+    font-size: 25px;
+    color: #303030;
+    margin-bottom: 15px;
+}
+.para-page5 p{
+    font-size: 15px;
+    color: #686868;
+    margin-bottom: 20px;
+}
+/*start section footer*/
+.footer-1 {
+    height: 60vh;
+    background-color: rgb(21, 21, 20);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box-footer {
+    width: 24%;
+    height: 300px;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.box-footer h3 {
+    padding-left: 30px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.box-footer p {
+    padding-left: 30px;
+    margin-bottom: 20px;
+    color: #969696;
+    font-size: 18px;
+}
+
+.box4 {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer-list {
+    display: flex;
+
+}
+
+.footer-list i {
+    padding-left: 30px;
+    margin-inline: 20px;
+    margin-bottom: 35px;
+    width: 30px;
+    color: #969696;
+}
+
+.footer-list a {
+    text-decoration: none;
+    color: #969696;
+    font-size: 18px;
+}
+
+.footer2 {
+    height:50vh;
+    background-color: #121212;
+}
+
+.img-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 15px;
+    color: #777777;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.link-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.link-footer i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #777777;
+    background-color: #484540;
+    margin-inline: 5px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.link-footer a {
+    text-decoration: none;
+}
+
+.link-footer i:hover {
+    color: white;
+    background-color: rgb(0, 100, 255);
+}
+
